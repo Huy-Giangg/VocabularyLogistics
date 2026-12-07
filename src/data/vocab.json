@@ -1,0 +1,2257 @@
+{
+  "title": "150 Từ Vựng Logistics Cốt Lõi (15 Ngày)",
+  "subtitle": "Bao quát toàn bộ nghiệp vụ từ A–Z • Mỗi ngày 10 từ vựng thực chiến kèm ví dụ ngữ cảnh chuẩn ngành",
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "titleVi": "CÁC BÊN THAM GIA",
+      "titleEn": "PARTIES IN LOGISTICS",
+      "description": "Những đối tượng bạn sẽ làm việc và nhắc tên hàng ngày trong email và chứng từ.",
+      "words": [
+        {
+          "id": 1,
+          "day": 1,
+          "indexInDay": 1,
+          "term": "Shipper",
+          "abbreviation": null,
+          "ipa": "/ˈʃɪp.ər/",
+          "meaning": "Người gửi hàng / Chủ hàng xuất",
+          "example": "The shipper is responsible for packing the goods.",
+          "acceptedAnswers": [
+            "shipper"
+          ]
+        },
+        {
+          "id": 2,
+          "day": 1,
+          "indexInDay": 2,
+          "term": "Consignee (Cnee)",
+          "abbreviation": "Cnee",
+          "ipa": "/ˌkɒn.saɪˈniː/",
+          "meaning": "Người nhận hàng",
+          "example": "Please check the consignee's address on the B/L.",
+          "acceptedAnswers": [
+            "cnee",
+            "consignee",
+            "consignee (cnee)"
+          ]
+        },
+        {
+          "id": 3,
+          "day": 1,
+          "indexInDay": 3,
+          "term": "Forwarder (FWD)",
+          "abbreviation": "FWD",
+          "ipa": "/ˈfɔː.wə.dər/",
+          "meaning": "Công ty giao nhận vận tải",
+          "example": "We booked the shipment through a freight forwarder.",
+          "acceptedAnswers": [
+            "forwarder",
+            "forwarder (fwd)",
+            "fwd"
+          ]
+        },
+        {
+          "id": 4,
+          "day": 1,
+          "indexInDay": 4,
+          "term": "Carrier / Shipping line",
+          "abbreviation": null,
+          "ipa": "/ˈkær.i.ər/",
+          "meaning": "Hãng vận chuyển / Hãng tàu",
+          "example": "Which carrier offers the fastest transit time?",
+          "acceptedAnswers": [
+            "carrier",
+            "carrier / shipping line",
+            "shipping line"
+          ]
+        },
+        {
+          "id": 5,
+          "day": 1,
+          "indexInDay": 5,
+          "term": "Customs broker",
+          "abbreviation": null,
+          "ipa": "/ˈkʌs.təmz ˈbrəʊ.kər/",
+          "meaning": "Đại lý khai thuê hải quan",
+          "example": "Our customs broker will handle the clearance.",
+          "acceptedAnswers": [
+            "customs broker"
+          ]
+        },
+        {
+          "id": 6,
+          "day": 1,
+          "indexInDay": 6,
+          "term": "Notify party",
+          "abbreviation": null,
+          "ipa": "/ˈnəʊ.tɪ.faɪ ˈpɑː.ti/",
+          "meaning": "Bên nhận thông báo (khi hàng đến)",
+          "example": "The bank is listed as the notify party.",
+          "acceptedAnswers": [
+            "notify party"
+          ]
+        },
+        {
+          "id": 7,
+          "day": 1,
+          "indexInDay": 7,
+          "term": "Overseas agent",
+          "abbreviation": null,
+          "ipa": "/ˌəʊ.vəˈsiːz ˈeɪ.dʒənt/",
+          "meaning": "Đại lý nước ngoài",
+          "example": "Contact our overseas agent in Japan for D/O.",
+          "acceptedAnswers": [
+            "overseas agent"
+          ]
+        },
+        {
+          "id": 8,
+          "day": 1,
+          "indexInDay": 8,
+          "term": "Importer",
+          "abbreviation": null,
+          "ipa": "/ɪmˈpɔː.tər/",
+          "meaning": "Nhà nhập khẩu",
+          "example": "The importer must pay all import duties.",
+          "acceptedAnswers": [
+            "importer"
+          ]
+        },
+        {
+          "id": 9,
+          "day": 1,
+          "indexInDay": 9,
+          "term": "Exporter",
+          "abbreviation": null,
+          "ipa": "/ɪkˈspɔː.tər/",
+          "meaning": "Nhà xuất khẩu",
+          "example": "Vietnam is a major exporter of textiles.",
+          "acceptedAnswers": [
+            "exporter"
+          ]
+        },
+        {
+          "id": 10,
+          "day": 1,
+          "indexInDay": 10,
+          "term": "Supplier / Vendor",
+          "abbreviation": null,
+          "ipa": "/səˈplaɪ.ər/",
+          "meaning": "Nhà cung cấp",
+          "example": "The supplier confirmed the cargo is ready.",
+          "acceptedAnswers": [
+            "supplier",
+            "supplier / vendor",
+            "vendor"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "titleVi": "HÀNG HÓA & ĐÓNG GÓI",
+      "titleEn": "CARGO & PACKAGING",
+      "description": "Từ vựng dùng để mô tả đặc tính, trọng lượng, số lượng và quy cách đóng gói hàng hóa.",
+      "words": [
+        {
+          "id": 11,
+          "day": 2,
+          "indexInDay": 1,
+          "term": "Cargo / Freight",
+          "abbreviation": null,
+          "ipa": "/ˈkɑː.ɡəʊ/",
+          "meaning": "Hàng hóa vận chuyển",
+          "example": "The vessel is carrying bulk cargo.",
+          "acceptedAnswers": [
+            "cargo",
+            "cargo / freight",
+            "freight"
+          ]
+        },
+        {
+          "id": 12,
+          "day": 2,
+          "indexInDay": 2,
+          "term": "Shipment",
+          "abbreviation": null,
+          "ipa": "/ˈʃɪp.mənt/",
+          "meaning": "Lô hàng",
+          "example": "When will the next shipment arrive?",
+          "acceptedAnswers": [
+            "shipment"
+          ]
+        },
+        {
+          "id": 13,
+          "day": 2,
+          "indexInDay": 3,
+          "term": "Commodity",
+          "abbreviation": null,
+          "ipa": "/kəˈmɒd.ə.ti/",
+          "meaning": "Mặt hàng / Loại hàng hóa",
+          "example": "Please state the exact commodity on the SI.",
+          "acceptedAnswers": [
+            "commodity"
+          ]
+        },
+        {
+          "id": 14,
+          "day": 2,
+          "indexInDay": 4,
+          "term": "Gross Weight (GW)",
+          "abbreviation": "GW",
+          "ipa": "/ɡrəʊs weɪt/",
+          "meaning": "Trọng lượng cả bì (gồm bao bì)",
+          "example": "The gross weight of this pallet is 500 kg.",
+          "acceptedAnswers": [
+            "gross weight",
+            "gross weight (gw)",
+            "gw"
+          ]
+        },
+        {
+          "id": 15,
+          "day": 2,
+          "indexInDay": 5,
+          "term": "Net Weight (NW)",
+          "abbreviation": "NW",
+          "ipa": "/net weɪt/",
+          "meaning": "Trọng lượng tịnh (chỉ tính hàng)",
+          "example": "Net weight is always less than gross weight.",
+          "acceptedAnswers": [
+            "net weight",
+            "net weight (nw)",
+            "nw"
+          ]
+        },
+        {
+          "id": 16,
+          "day": 2,
+          "indexInDay": 6,
+          "term": "Volume / CBM",
+          "abbreviation": null,
+          "ipa": "/ˈvɒl.juːm/",
+          "meaning": "Thể tích / Số khối (m³)",
+          "example": "LCL freight is calculated based on CBM.",
+          "acceptedAnswers": [
+            "cbm",
+            "volume",
+            "volume / cbm"
+          ]
+        },
+        {
+          "id": 17,
+          "day": 2,
+          "indexInDay": 7,
+          "term": "Pallet",
+          "abbreviation": null,
+          "ipa": "/ˈpæl.ət/",
+          "meaning": "Kệ kê hàng (bằng gỗ/nhựa)",
+          "example": "All cartons must be stacked on pallets.",
+          "acceptedAnswers": [
+            "pallet"
+          ]
+        },
+        {
+          "id": 18,
+          "day": 2,
+          "indexInDay": 8,
+          "term": "Carton (CTN)",
+          "abbreviation": "CTN",
+          "ipa": "/ˈkɑː.tən/",
+          "meaning": "Thùng các-tông",
+          "example": "There are 20 cartons in total.",
+          "acceptedAnswers": [
+            "carton",
+            "carton (ctn)",
+            "ctn"
+          ]
+        },
+        {
+          "id": 19,
+          "day": 2,
+          "indexInDay": 9,
+          "term": "Fragile",
+          "abbreviation": null,
+          "ipa": "/ˈfrædʒ.aɪl/",
+          "meaning": "Hàng dễ vỡ",
+          "example": "Put a \"Fragile\" sticker on the glass boxes.",
+          "acceptedAnswers": [
+            "fragile"
+          ]
+        },
+        {
+          "id": 20,
+          "day": 2,
+          "indexInDay": 10,
+          "term": "Dangerous Goods (DG)",
+          "abbreviation": "DG",
+          "ipa": "/ˈdeɪn.dʒər.əs ɡʊdz/",
+          "meaning": "Hàng nguy hiểm (hóa chất, pin...)",
+          "example": "DG cargo requires an MSDS certificate.",
+          "acceptedAnswers": [
+            "dangerous goods",
+            "dangerous goods (dg)",
+            "dg"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "titleVi": "CONTAINER & PHƯƠNG TIỆN VẬN TẢI",
+      "titleEn": "EQUIPMENT & VESSELS",
+      "description": "Các thuật ngữ liên quan đến vỏ container, tàu biển và khu vực bãi cảng.",
+      "words": [
+        {
+          "id": 21,
+          "day": 3,
+          "indexInDay": 1,
+          "term": "Vessel",
+          "abbreviation": null,
+          "ipa": "/ˈves.əl/",
+          "meaning": "Tàu biển (chở hàng)",
+          "example": "What is the vessel name and voyage number?",
+          "acceptedAnswers": [
+            "vessel"
+          ]
+        },
+        {
+          "id": 22,
+          "day": 3,
+          "indexInDay": 2,
+          "term": "Voyage (VOY)",
+          "abbreviation": "VOY",
+          "ipa": "/ˈvɔɪ.ɪdʒ/",
+          "meaning": "Chuyến tàu",
+          "example": "Check the voyage number on the schedule.",
+          "acceptedAnswers": [
+            "voy",
+            "voyage",
+            "voyage (voy)"
+          ]
+        },
+        {
+          "id": 23,
+          "day": 3,
+          "indexInDay": 3,
+          "term": "FCL (Full Container Load)",
+          "abbreviation": "FCL",
+          "ipa": "/ˌef.siːˈel/",
+          "meaning": "Hàng nguyên container",
+          "example": "We are shipping 2x20'DC FCL to Korea.",
+          "acceptedAnswers": [
+            "fcl",
+            "fcl (full container load)",
+            "full container load"
+          ]
+        },
+        {
+          "id": 24,
+          "day": 3,
+          "indexInDay": 4,
+          "term": "LCL (Less than Container Load)",
+          "abbreviation": "LCL",
+          "ipa": "/ˌel.siːˈel/",
+          "meaning": "Hàng lẻ (ghép chung container)",
+          "example": "For 3 CBM, LCL is much cheaper than FCL.",
+          "acceptedAnswers": [
+            "lcl",
+            "lcl (less than container load)",
+            "less than container load"
+          ]
+        },
+        {
+          "id": 25,
+          "day": 3,
+          "indexInDay": 5,
+          "term": "Dry Container (DC)",
+          "abbreviation": "DC",
+          "ipa": "/draɪ kənˈteɪ.nər/",
+          "meaning": "Container khô (container thường)",
+          "example": "Garments are usually loaded into a 20'DC.",
+          "acceptedAnswers": [
+            "dc",
+            "dry container",
+            "dry container (dc)"
+          ]
+        },
+        {
+          "id": 26,
+          "day": 3,
+          "indexInDay": 6,
+          "term": "High Cube (HC)",
+          "abbreviation": "HC",
+          "ipa": "/haɪ kjuːb/",
+          "meaning": "Container cao (cao hơn loại thường)",
+          "example": "Use a 40'HC for light, bulky cargo.",
+          "acceptedAnswers": [
+            "hc",
+            "high cube",
+            "high cube (hc)"
+          ]
+        },
+        {
+          "id": 27,
+          "day": 3,
+          "indexInDay": 7,
+          "term": "Reefer (RF)",
+          "abbreviation": "RF",
+          "ipa": "/ˈriː.fər/",
+          "meaning": "Container lạnh",
+          "example": "Frozen seafood must be shipped in a reefer.",
+          "acceptedAnswers": [
+            "reefer",
+            "reefer (rf)",
+            "rf"
+          ]
+        },
+        {
+          "id": 28,
+          "day": 3,
+          "indexInDay": 8,
+          "term": "Seal",
+          "abbreviation": null,
+          "ipa": "/siːl/",
+          "meaning": "Kẹp chì niêm phong container",
+          "example": "Do not break the seal before customs inspection.",
+          "acceptedAnswers": [
+            "seal"
+          ]
+        },
+        {
+          "id": 29,
+          "day": 3,
+          "indexInDay": 9,
+          "term": "Container Yard (CY)",
+          "abbreviation": "CY",
+          "ipa": "/kənˈteɪ.nər jɑːd/",
+          "meaning": "Bãi chứa container tại cảng",
+          "example": "Drop off the laden container at the CY.",
+          "acceptedAnswers": [
+            "container yard",
+            "container yard (cy)",
+            "cy"
+          ]
+        },
+        {
+          "id": 30,
+          "day": 3,
+          "indexInDay": 10,
+          "term": "CFS (Container Freight Station)",
+          "abbreviation": "CFS",
+          "ipa": "/ˌsiː.efˈes/",
+          "meaning": "Kho khai thác hàng lẻ",
+          "example": "Deliver the LCL boxes to the CFS warehouse.",
+          "acceptedAnswers": [
+            "cfs",
+            "cfs (container freight station)",
+            "container freight station"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "titleVi": "CÁC LOẠI CONTAINER ĐẶC BIỆT & VỎ RỖNG",
+      "titleEn": "SPECIAL EQUIPMENT",
+      "description": "Thuật ngữ về các loại container chuyên dụng và quy trình cấp/trả vỏ container.",
+      "words": [
+        {
+          "id": 31,
+          "day": 4,
+          "indexInDay": 1,
+          "term": "Open Top (OT)",
+          "abbreviation": "OT",
+          "ipa": "/ˈəʊ.pən tɒp/",
+          "meaning": "Container mở nóc (hàng quá khổ cao)",
+          "example": "Heavy machinery is loaded into an Open Top.",
+          "acceptedAnswers": [
+            "open top",
+            "open top (ot)",
+            "ot"
+          ]
+        },
+        {
+          "id": 32,
+          "day": 4,
+          "indexInDay": 2,
+          "term": "Flat Rack (FR)",
+          "abbreviation": "FR",
+          "ipa": "/flæt ræk/",
+          "meaning": "Container mặt phẳng (không vách/mái)",
+          "example": "Oversized pipes require a 40' Flat Rack.",
+          "acceptedAnswers": [
+            "flat rack",
+            "flat rack (fr)",
+            "fr"
+          ]
+        },
+        {
+          "id": 33,
+          "day": 4,
+          "indexInDay": 3,
+          "term": "ISO Tank",
+          "abbreviation": null,
+          "ipa": "/ˈaɪ.səʊ tæŋk/",
+          "meaning": "Container bồn (chở chất lỏng/khí)",
+          "example": "Liquid chemicals are shipped in ISO tanks.",
+          "acceptedAnswers": [
+            "iso tank"
+          ]
+        },
+        {
+          "id": 34,
+          "day": 4,
+          "indexInDay": 4,
+          "term": "Empty container",
+          "abbreviation": null,
+          "ipa": "/ˈemp.ti kənˈteɪ.nər/",
+          "meaning": "Container rỗng",
+          "example": "Pick up the empty container at the depot.",
+          "acceptedAnswers": [
+            "empty container"
+          ]
+        },
+        {
+          "id": 35,
+          "day": 4,
+          "indexInDay": 5,
+          "term": "Laden / Full container",
+          "abbreviation": null,
+          "ipa": "/ˈleɪ.dən/",
+          "meaning": "Container có hàng (đã đóng hàng)",
+          "example": "Gate-in the laden container before closing time.",
+          "acceptedAnswers": [
+            "full container",
+            "laden",
+            "laden / full container"
+          ]
+        },
+        {
+          "id": 36,
+          "day": 4,
+          "indexInDay": 6,
+          "term": "Container Depot",
+          "abbreviation": null,
+          "ipa": "/ˈdep.əʊ/",
+          "meaning": "Bãi chứa vỏ container rỗng",
+          "example": "Return the empty box to the designated depot.",
+          "acceptedAnswers": [
+            "container depot"
+          ]
+        },
+        {
+          "id": 37,
+          "day": 4,
+          "indexInDay": 7,
+          "term": "Tare weight",
+          "abbreviation": null,
+          "ipa": "/teər weɪt/",
+          "meaning": "Trọng lượng vỏ container rỗng",
+          "example": "Check the tare weight printed on the door.",
+          "acceptedAnswers": [
+            "tare weight"
+          ]
+        },
+        {
+          "id": 38,
+          "day": 4,
+          "indexInDay": 8,
+          "term": "Payload / Max gross",
+          "abbreviation": null,
+          "ipa": "/ˈpeɪ.ləʊd/",
+          "meaning": "Trọng tải hàng tối đa cho phép",
+          "example": "Do not exceed the container's maximum payload.",
+          "acceptedAnswers": [
+            "max gross",
+            "payload",
+            "payload / max gross"
+          ]
+        },
+        {
+          "id": 39,
+          "day": 4,
+          "indexInDay": 9,
+          "term": "VGM (Verified Gross Mass)",
+          "abbreviation": "VGM",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phiếu xác nhận khối lượng toàn bộ",
+          "example": "Submit VGM to the carrier before loading.",
+          "acceptedAnswers": [
+            "verified gross mass",
+            "vgm",
+            "vgm (verified gross mass)"
+          ]
+        },
+        {
+          "id": 40,
+          "day": 4,
+          "indexInDay": 10,
+          "term": "Equipment Interchange Receipt (EIR)",
+          "abbreviation": "EIR",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phiếu giao nhận container (phơi phiếu)",
+          "example": "Keep the EIR safely after dropping off the box.",
+          "acceptedAnswers": [
+            "eir",
+            "equipment interchange receipt",
+            "equipment interchange receipt (eir)"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "titleVi": "BỘ CHỨNG TỪ VẬN TẢI & THƯƠNG MẠI",
+      "titleEn": "CORE DOCUMENTS",
+      "description": "Những giấy tờ quan trọng nhất quyết định việc giao nhận và thanh toán lô hàng.",
+      "words": [
+        {
+          "id": 41,
+          "day": 5,
+          "indexInDay": 1,
+          "term": "Bill of Lading (B/L)",
+          "abbreviation": "B/L",
+          "ipa": "/ˌbɪl əv ˈleɪ.dɪŋ/",
+          "meaning": "Vận đơn đường biển",
+          "example": "Original B/L is required to release the cargo.",
+          "acceptedAnswers": [
+            "b/l",
+            "bill of lading",
+            "bill of lading (b/l)"
+          ]
+        },
+        {
+          "id": 42,
+          "day": 5,
+          "indexInDay": 2,
+          "term": "Air Waybill (AWB)",
+          "abbreviation": "AWB",
+          "ipa": "/ˈeə ˌweɪ.bɪl/",
+          "meaning": "Vận đơn hàng không",
+          "example": "Send me a copy of the AWB for tracking.",
+          "acceptedAnswers": [
+            "air waybill",
+            "air waybill (awb)",
+            "awb"
+          ]
+        },
+        {
+          "id": 43,
+          "day": 5,
+          "indexInDay": 3,
+          "term": "Commercial Invoice (CI)",
+          "abbreviation": "CI",
+          "ipa": "/kəˌmɜː.ʃəl ˈɪn.vɔɪs/",
+          "meaning": "Hóa đơn thương mại",
+          "example": "Customs checks the value on the Commercial Invoice.",
+          "acceptedAnswers": [
+            "ci",
+            "commercial invoice",
+            "commercial invoice (ci)"
+          ]
+        },
+        {
+          "id": 44,
+          "day": 5,
+          "indexInDay": 4,
+          "term": "Packing List (PL)",
+          "abbreviation": "PL",
+          "ipa": "/ˈpæk.ɪŋ lɪst/",
+          "meaning": "Phiếu đóng gói chi tiết",
+          "example": "The Packing List shows the weight of each box.",
+          "acceptedAnswers": [
+            "packing list",
+            "packing list (pl)",
+            "pl"
+          ]
+        },
+        {
+          "id": 45,
+          "day": 5,
+          "indexInDay": 5,
+          "term": "Certificate of Origin (C/O)",
+          "abbreviation": "C/O",
+          "ipa": "/səˌtɪf.ɪ.kət əv ˈɒr.ɪ.dʒɪn/",
+          "meaning": "Giấy chứng nhận xuất xứ",
+          "example": "Form E C/O reduces import tax from China.",
+          "acceptedAnswers": [
+            "c/o",
+            "certificate of origin",
+            "certificate of origin (c/o)"
+          ]
+        },
+        {
+          "id": 46,
+          "day": 5,
+          "indexInDay": 6,
+          "term": "Shipping Instruction (SI)",
+          "abbreviation": "SI",
+          "ipa": "/ˈʃɪp.ɪŋ ɪnˈstrʌk.ʃən/",
+          "meaning": "Hướng dẫn làm vận đơn",
+          "example": "Submit the SI before the carrier's cut-off time.",
+          "acceptedAnswers": [
+            "shipping instruction",
+            "shipping instruction (si)",
+            "si"
+          ]
+        },
+        {
+          "id": 47,
+          "day": 5,
+          "indexInDay": 7,
+          "term": "Booking Confirmation",
+          "abbreviation": null,
+          "ipa": "/ˈbʊk.ɪŋ ˌkɒn.fəˈmeɪ.ʃən/",
+          "meaning": "Xác nhận đặt chỗ với hãng tàu",
+          "example": "We received the Booking Confirmation for Friday.",
+          "acceptedAnswers": [
+            "booking confirmation"
+          ]
+        },
+        {
+          "id": 48,
+          "day": 5,
+          "indexInDay": 8,
+          "term": "Arrival Notice (A/N)",
+          "abbreviation": "A/N",
+          "ipa": "/əˈraɪ.vəl ˈnəʊ.tɪs/",
+          "meaning": "Thông báo hàng đến",
+          "example": "The forwarder sent the Arrival Notice today.",
+          "acceptedAnswers": [
+            "a/n",
+            "arrival notice",
+            "arrival notice (a/n)"
+          ]
+        },
+        {
+          "id": 49,
+          "day": 5,
+          "indexInDay": 9,
+          "term": "Delivery Order (D/O)",
+          "abbreviation": "D/O",
+          "ipa": "/dɪˈlɪv.ər.i ˈɔː.dər/",
+          "meaning": "Lệnh giao hàng",
+          "example": "Pay the local charges to get the D/O.",
+          "acceptedAnswers": [
+            "d/o",
+            "delivery order",
+            "delivery order (d/o)"
+          ]
+        },
+        {
+          "id": 50,
+          "day": 5,
+          "indexInDay": 10,
+          "term": "Manifest",
+          "abbreviation": null,
+          "ipa": "/ˈmæn.ɪ.fest/",
+          "meaning": "Bản lược khai hàng hóa (nộp HQ)",
+          "example": "Any change after manifest submission incurs a fee.",
+          "acceptedAnswers": [
+            "manifest"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "titleVi": "PHÂN LOẠI VẬN ĐƠN & CHỨNG TỪ BỔ TRỢ",
+      "titleEn": "B/L TYPES & CERTS",
+      "description": "Các hình thức phát hành vận đơn và chứng từ kiểm tra chuyên ngành hay gặp.",
+      "words": [
+        {
+          "id": 51,
+          "day": 6,
+          "indexInDay": 1,
+          "term": "Master B/L (MBL)",
+          "abbreviation": "MBL",
+          "ipa": "/ˈmɑː.stər/",
+          "meaning": "Vận đơn chủ (do hãng tàu cấp)",
+          "example": "The carrier issued the Master B/L to the FWD.",
+          "acceptedAnswers": [
+            "master b/l",
+            "master b/l (mbl)",
+            "mbl"
+          ]
+        },
+        {
+          "id": 52,
+          "day": 6,
+          "indexInDay": 2,
+          "term": "House B/L (HBL)",
+          "abbreviation": "HBL",
+          "ipa": "/haʊs/",
+          "meaning": "Vận đơn nhà (do Forwarder cấp)",
+          "example": "We received the House B/L from our forwarder.",
+          "acceptedAnswers": [
+            "hbl",
+            "house b/l",
+            "house b/l (hbl)"
+          ]
+        },
+        {
+          "id": 53,
+          "day": 6,
+          "indexInDay": 3,
+          "term": "Original B/L (OBL)",
+          "abbreviation": "OBL",
+          "ipa": "/əˈrɪdʒ.ən.əl/",
+          "meaning": "Vận đơn gốc (thường có 3 bản gốc)",
+          "example": "Courier the 3/3 Original B/L to the buyer.",
+          "acceptedAnswers": [
+            "obl",
+            "original b/l",
+            "original b/l (obl)"
+          ]
+        },
+        {
+          "id": 54,
+          "day": 6,
+          "indexInDay": 4,
+          "term": "Surrendered B/L / Telex Release",
+          "abbreviation": null,
+          "ipa": "/səˈren.dəd/",
+          "meaning": "Vận đơn điện giao hàng (không cần bản gốc)",
+          "example": "Shipper requested Telex Release for fast pickup.",
+          "acceptedAnswers": [
+            "surrendered b/l",
+            "surrendered b/l / telex release",
+            "telex release"
+          ]
+        },
+        {
+          "id": 55,
+          "day": 6,
+          "indexInDay": 5,
+          "term": "Seaway Bill (SWB)",
+          "abbreviation": "SWB",
+          "ipa": "/ˈsiː.weɪ bɪl/",
+          "meaning": "Giấy gửi hàng đường biển",
+          "example": "Seaway Bill is used for trusted partners.",
+          "acceptedAnswers": [
+            "seaway bill",
+            "seaway bill (swb)",
+            "swb"
+          ]
+        },
+        {
+          "id": 56,
+          "day": 6,
+          "indexInDay": 6,
+          "term": "Draft B/L",
+          "abbreviation": null,
+          "ipa": "/drɑːft/",
+          "meaning": "Vận đơn nháp (để kiểm tra thông tin)",
+          "example": "Please confirm the Draft B/L before 5 PM.",
+          "acceptedAnswers": [
+            "draft b/l"
+          ]
+        },
+        {
+          "id": 57,
+          "day": 6,
+          "indexInDay": 7,
+          "term": "Phytosanitary Certificate",
+          "abbreviation": null,
+          "ipa": "/ˌfaɪ.təʊˈsæn.ɪ.tər.i/",
+          "meaning": "Giấy chứng nhận kiểm dịch thực vật",
+          "example": "Wooden pallets need a Phytosanitary Certificate.",
+          "acceptedAnswers": [
+            "phytosanitary certificate"
+          ]
+        },
+        {
+          "id": 58,
+          "day": 6,
+          "indexInDay": 8,
+          "term": "Fumigation Certificate",
+          "abbreviation": null,
+          "ipa": "/ˌfjuː.mɪˈɡeɪ.ʃən/",
+          "meaning": "Giấy chứng nhận hun trùng",
+          "example": "Australia requires a Fumigation Certificate.",
+          "acceptedAnswers": [
+            "fumigation certificate"
+          ]
+        },
+        {
+          "id": 59,
+          "day": 6,
+          "indexInDay": 9,
+          "term": "Certificate of Quality (C/Q)",
+          "abbreviation": "C/Q",
+          "ipa": "/ˈkwɒl.ə.ti/",
+          "meaning": "Giấy chứng nhận chất lượng",
+          "example": "Provide C/Q along with the commercial invoice.",
+          "acceptedAnswers": [
+            "c/q",
+            "certificate of quality",
+            "certificate of quality (c/q)"
+          ]
+        },
+        {
+          "id": 60,
+          "day": 6,
+          "indexInDay": 10,
+          "term": "Insurance Policy",
+          "abbreviation": null,
+          "ipa": "/ɪnˈʃɔː.rəns ˈpɒl.ə.si/",
+          "meaning": "Đơn bảo hiểm hàng hóa",
+          "example": "Under CIF, seller must provide an Insurance Policy.",
+          "acceptedAnswers": [
+            "insurance policy"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "titleVi": "LỊCH TRÌNH & VẬN HÀNH TÀU",
+      "titleEn": "SCHEDULES & OPERATIONS",
+      "description": "Các mốc thời gian và hoạt động đóng/dỡ, di chuyển của lô hàng.",
+      "words": [
+        {
+          "id": 61,
+          "day": 7,
+          "indexInDay": 1,
+          "term": "ETD (Est. Time of Departure)",
+          "abbreviation": "ETD",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Thời gian khởi hành dự kiến",
+          "example": "The ETD from Hai Phong is December 10.",
+          "acceptedAnswers": [
+            "est. time of departure",
+            "etd",
+            "etd (est. time of departure)"
+          ]
+        },
+        {
+          "id": 62,
+          "day": 7,
+          "indexInDay": 2,
+          "term": "ETA (Est. Time of Arrival)",
+          "abbreviation": "ETA",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Thời gian đến nơi dự kiến",
+          "example": "Please update the latest ETA at destination.",
+          "acceptedAnswers": [
+            "est. time of arrival",
+            "eta",
+            "eta (est. time of arrival)"
+          ]
+        },
+        {
+          "id": 63,
+          "day": 7,
+          "indexInDay": 3,
+          "term": "POL (Port of Loading)",
+          "abbreviation": "POL",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Cảng xếp hàng (cảng đi)",
+          "example": "Cat Lai is the POL for this shipment.",
+          "acceptedAnswers": [
+            "pol",
+            "pol (port of loading)",
+            "port of loading"
+          ]
+        },
+        {
+          "id": 64,
+          "day": 7,
+          "indexInDay": 4,
+          "term": "POD (Port of Discharge)",
+          "abbreviation": "POD",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Cảng dỡ hàng (cảng đến)",
+          "example": "What is the POD in the United States?",
+          "acceptedAnswers": [
+            "pod",
+            "pod (port of discharge)",
+            "port of discharge"
+          ]
+        },
+        {
+          "id": 65,
+          "day": 7,
+          "indexInDay": 5,
+          "term": "Transit time",
+          "abbreviation": null,
+          "ipa": "/ˈtræn.zɪt taɪm/",
+          "meaning": "Thời gian vận chuyển",
+          "example": "Direct service has a transit time of 5 days.",
+          "acceptedAnswers": [
+            "transit time"
+          ]
+        },
+        {
+          "id": 66,
+          "day": 7,
+          "indexInDay": 6,
+          "term": "Transshipment (T/S)",
+          "abbreviation": "T/S",
+          "ipa": "/trænsˈʃɪp.mənt/",
+          "meaning": "Chuyển tải (đổi tàu giữa đường)",
+          "example": "The cargo will do transshipment in Singapore.",
+          "acceptedAnswers": [
+            "t/s",
+            "transshipment",
+            "transshipment (t/s)"
+          ]
+        },
+        {
+          "id": 67,
+          "day": 7,
+          "indexInDay": 7,
+          "term": "Cut-off time / Closing time",
+          "abbreviation": null,
+          "ipa": "/ˈkʌt ɒf taɪm/",
+          "meaning": "Giờ cắt máng (hạn chót hạ hàng/SI)",
+          "example": "If we miss the cut-off time, the box stays behind.",
+          "acceptedAnswers": [
+            "closing time",
+            "cut-off time",
+            "cut-off time / closing time"
+          ]
+        },
+        {
+          "id": 68,
+          "day": 7,
+          "indexInDay": 8,
+          "term": "Stuffing / Loading",
+          "abbreviation": null,
+          "ipa": "/ˈstʌf.ɪŋ/",
+          "meaning": "Đóng hàng vào container",
+          "example": "Stuffing will take place at the factory tomorrow.",
+          "acceptedAnswers": [
+            "loading",
+            "stuffing",
+            "stuffing / loading"
+          ]
+        },
+        {
+          "id": 69,
+          "day": 7,
+          "indexInDay": 9,
+          "term": "Unloading / Stripping",
+          "abbreviation": null,
+          "ipa": "/ʌnˈləʊ.dɪŋ/",
+          "meaning": "Dỡ hàng ra khỏi container",
+          "example": "Unloading at the warehouse took three hours.",
+          "acceptedAnswers": [
+            "stripping",
+            "unloading",
+            "unloading / stripping"
+          ]
+        },
+        {
+          "id": 70,
+          "day": 7,
+          "indexInDay": 10,
+          "term": "Delay / Roll over",
+          "abbreviation": null,
+          "ipa": "/dɪˈleɪ/ /rəʊl ˈəʊ.vər/",
+          "meaning": "Trễ lịch / Rớt tàu sang chuyến sau",
+          "example": "Peak season caused our cargo to roll over.",
+          "acceptedAnswers": [
+            "delay",
+            "delay / roll over",
+            "roll over"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "titleVi": "ĐIỀU KIỆN THƯƠNG MẠI QUỐC TẾ",
+      "titleEn": "INCOTERMS",
+      "description": "Các điều kiện giao hàng quyết định trách nhiệm chi phí và rủi ro giữa người mua – người bán.",
+      "words": [
+        {
+          "id": 71,
+          "day": 8,
+          "indexInDay": 1,
+          "term": "Incoterms",
+          "abbreviation": null,
+          "ipa": "/ˈɪŋ.kəʊ.tɜːmz/",
+          "meaning": "Điều kiện thương mại quốc tế",
+          "example": "Which Incoterms 2020 rule applies to this contract?",
+          "acceptedAnswers": [
+            "incoterms"
+          ]
+        },
+        {
+          "id": 72,
+          "day": 8,
+          "indexInDay": 2,
+          "term": "EXW (Ex Works)",
+          "abbreviation": "EXW",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giao tại xưởng (người mua lo từ A–Z)",
+          "example": "Under EXW, buyer arranges pickup at seller's factory.",
+          "acceptedAnswers": [
+            "ex works",
+            "exw",
+            "exw (ex works)"
+          ]
+        },
+        {
+          "id": 73,
+          "day": 8,
+          "indexInDay": 3,
+          "term": "FCA (Free Carrier)",
+          "abbreviation": "FCA",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giao cho người chuyên chở",
+          "example": "FCA is recommended for containerized cargo.",
+          "acceptedAnswers": [
+            "fca",
+            "fca (free carrier)",
+            "free carrier"
+          ]
+        },
+        {
+          "id": 74,
+          "day": 8,
+          "indexInDay": 4,
+          "term": "FOB (Free On Board)",
+          "abbreviation": "FOB",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giao lên tàu tại cảng đi",
+          "example": "We usually import raw materials under FOB terms.",
+          "acceptedAnswers": [
+            "fob",
+            "fob (free on board)",
+            "free on board"
+          ]
+        },
+        {
+          "id": 75,
+          "day": 8,
+          "indexInDay": 5,
+          "term": "CFR (Cost and Freight)",
+          "abbreviation": "CFR",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Tiền hàng và cước phí (chưa bảo hiểm)",
+          "example": "Seller pays ocean freight under CFR.",
+          "acceptedAnswers": [
+            "cfr",
+            "cfr (cost and freight)",
+            "cost and freight"
+          ]
+        },
+        {
+          "id": 76,
+          "day": 8,
+          "indexInDay": 6,
+          "term": "CIF (Cost, Insurance & Freight)",
+          "abbreviation": "CIF",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Tiền hàng, bảo hiểm và cước phí",
+          "example": "Quote us your best CIF Hai Phong price.",
+          "acceptedAnswers": [
+            "cif",
+            "cif (cost, insurance & freight)",
+            "cost, insurance & freight"
+          ]
+        },
+        {
+          "id": 77,
+          "day": 8,
+          "indexInDay": 7,
+          "term": "CIP (Carriage & Insurance Paid To)",
+          "abbreviation": "CIP",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Cước phí và bảo hiểm trả tới đích",
+          "example": "CIP is commonly used for air shipments.",
+          "acceptedAnswers": [
+            "carriage & insurance paid to",
+            "cip",
+            "cip (carriage & insurance paid to)"
+          ]
+        },
+        {
+          "id": 78,
+          "day": 8,
+          "indexInDay": 8,
+          "term": "DAP (Delivered At Place)",
+          "abbreviation": "DAP",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giao tại địa điểm đến (chưa thông quan nhập)",
+          "example": "DAP means delivery right to buyer's warehouse.",
+          "acceptedAnswers": [
+            "dap",
+            "dap (delivered at place)",
+            "delivered at place"
+          ]
+        },
+        {
+          "id": 79,
+          "day": 8,
+          "indexInDay": 9,
+          "term": "DDP (Delivered Duty Paid)",
+          "abbreviation": "DDP",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giao đã nộp thuế (người bán lo trọn gói)",
+          "example": "Under DDP, seller handles import customs and tax.",
+          "acceptedAnswers": [
+            "ddp",
+            "ddp (delivered duty paid)",
+            "delivered duty paid"
+          ]
+        },
+        {
+          "id": 80,
+          "day": 8,
+          "indexInDay": 10,
+          "term": "Point of delivery",
+          "abbreviation": null,
+          "ipa": "/pɔɪnt əv dɪˈlɪv.ər.i/",
+          "meaning": "Điểm chuyển giao hàng hóa & rủi ro",
+          "example": "Risk transfers at the agreed point of delivery.",
+          "acceptedAnswers": [
+            "point of delivery"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "titleVi": "GIÁ CƯỚC & THANH TOÁN CƯỚC",
+      "titleEn": "FREIGHT & PAYMENT",
+      "description": "Từ vựng dùng khi hỏi báo giá, đàm phán cước và kiểm tra điều khoản thanh toán.",
+      "words": [
+        {
+          "id": 81,
+          "day": 9,
+          "indexInDay": 1,
+          "term": "Freight",
+          "abbreviation": null,
+          "ipa": "/freɪt/",
+          "meaning": "Cước vận chuyển",
+          "example": "Ocean freight rates fluctuate every week.",
+          "acceptedAnswers": [
+            "freight"
+          ]
+        },
+        {
+          "id": 82,
+          "day": 9,
+          "indexInDay": 2,
+          "term": "Quotation / Rate",
+          "abbreviation": null,
+          "ipa": "/kwəʊˈteɪ.ʃən/",
+          "meaning": "Báo giá / Mức giá cước",
+          "example": "Could you send us a quotation for air freight?",
+          "acceptedAnswers": [
+            "quotation",
+            "quotation / rate",
+            "rate"
+          ]
+        },
+        {
+          "id": 83,
+          "day": 9,
+          "indexInDay": 3,
+          "term": "All-in rate",
+          "abbreviation": null,
+          "ipa": "/ɔːl ɪn reɪt/",
+          "meaning": "Giá cước trọn gói (đã gồm phụ phí)",
+          "example": "Please quote an all-in rate to Los Angeles.",
+          "acceptedAnswers": [
+            "all-in rate"
+          ]
+        },
+        {
+          "id": 84,
+          "day": 9,
+          "indexInDay": 4,
+          "term": "Validity",
+          "abbreviation": null,
+          "ipa": "/vəˈlɪd.ə.ti/",
+          "meaning": "Hiệu lực báo giá",
+          "example": "What is the validity of this freight rate?",
+          "acceptedAnswers": [
+            "validity"
+          ]
+        },
+        {
+          "id": 85,
+          "day": 9,
+          "indexInDay": 5,
+          "term": "Prepaid",
+          "abbreviation": null,
+          "ipa": "/ˌpriːˈpeɪd/",
+          "meaning": "Cước trả trước (người gửi trả)",
+          "example": "Freight prepaid is used for CIF terms.",
+          "acceptedAnswers": [
+            "prepaid"
+          ]
+        },
+        {
+          "id": 86,
+          "day": 9,
+          "indexInDay": 6,
+          "term": "Collect",
+          "abbreviation": null,
+          "ipa": "/kəˈlekt/",
+          "meaning": "Cước trả sau (người nhận trả)",
+          "example": "Freight collect is used for FOB terms.",
+          "acceptedAnswers": [
+            "collect"
+          ]
+        },
+        {
+          "id": 87,
+          "day": 9,
+          "indexInDay": 7,
+          "term": "Debit Note (D/N)",
+          "abbreviation": "D/N",
+          "ipa": "/ˈdeb.ɪt nəʊt/",
+          "meaning": "Giấy báo nợ (yêu cầu thanh toán phí)",
+          "example": "Please send us the Debit Note for local charges.",
+          "acceptedAnswers": [
+            "d/n",
+            "debit note",
+            "debit note (d/n)"
+          ]
+        },
+        {
+          "id": 88,
+          "day": 9,
+          "indexInDay": 8,
+          "term": "Credit Note (C/N)",
+          "abbreviation": "C/N",
+          "ipa": "/ˈkred.ɪt nəʊt/",
+          "meaning": "Giấy báo có (điều chỉnh giảm/hoàn tiền)",
+          "example": "We issued a Credit Note for the overcharged fee.",
+          "acceptedAnswers": [
+            "c/n",
+            "credit note",
+            "credit note (c/n)"
+          ]
+        },
+        {
+          "id": 89,
+          "day": 9,
+          "indexInDay": 9,
+          "term": "Payable at",
+          "abbreviation": null,
+          "ipa": "/ˈpeɪ.ə.bəl æt/",
+          "meaning": "Nơi thanh toán cước phí",
+          "example": "Ocean freight is payable at destination.",
+          "acceptedAnswers": [
+            "payable at"
+          ]
+        },
+        {
+          "id": 90,
+          "day": 9,
+          "indexInDay": 10,
+          "term": "Surcharge",
+          "abbreviation": null,
+          "ipa": "/ˈsɜː.tʃɑːdʒ/",
+          "meaning": "Phụ phí (ngoài cước chính)",
+          "example": "Check if there is any hidden surcharge.",
+          "acceptedAnswers": [
+            "surcharge"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "titleVi": "CÁC LOẠI PHỤ PHÍ PHỔ BIẾN",
+      "titleEn": "COMMON SURCHARGES",
+      "description": "Các loại phí địa phương và phụ phí hãng tàu thường xuyên xuất hiện trên báo giá.",
+      "words": [
+        {
+          "id": 91,
+          "day": 10,
+          "indexInDay": 1,
+          "term": "Local charges",
+          "abbreviation": null,
+          "ipa": "/ˈləʊ.kəl tʃɑːdʒɪz/",
+          "meaning": "Phí địa phương (tại cảng đi/đến)",
+          "example": "Consignee will pay local charges at POD.",
+          "acceptedAnswers": [
+            "local charges"
+          ]
+        },
+        {
+          "id": 92,
+          "day": 10,
+          "indexInDay": 2,
+          "term": "THC (Terminal Handling Charge)",
+          "abbreviation": "THC",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phí xếp dỡ tại cảng",
+          "example": "THC is a mandatory local charge at both ports.",
+          "acceptedAnswers": [
+            "terminal handling charge",
+            "thc",
+            "thc (terminal handling charge)"
+          ]
+        },
+        {
+          "id": 93,
+          "day": 10,
+          "indexInDay": 3,
+          "term": "Demurrage (DEM)",
+          "abbreviation": "DEM",
+          "ipa": "/dɪˈmʌr.ɪdʒ/",
+          "meaning": "Phí lưu container tại bãi cảng",
+          "example": "Clear customs quickly to avoid demurrage.",
+          "acceptedAnswers": [
+            "dem",
+            "demurrage",
+            "demurrage (dem)"
+          ]
+        },
+        {
+          "id": 94,
+          "day": 10,
+          "indexInDay": 4,
+          "term": "Detention (DET)",
+          "abbreviation": "DET",
+          "ipa": "/dɪˈten.ʃən/",
+          "meaning": "Phí lưu container tại kho riêng",
+          "example": "Return the empty box before detention starts.",
+          "acceptedAnswers": [
+            "det",
+            "detention",
+            "detention (det)"
+          ]
+        },
+        {
+          "id": 95,
+          "day": 10,
+          "indexInDay": 5,
+          "term": "Free time",
+          "abbreviation": null,
+          "ipa": "/friː taɪm/",
+          "meaning": "Thời gian miễn phí lưu bãi/lưu vỏ",
+          "example": "We requested 14 days combined free time.",
+          "acceptedAnswers": [
+            "free time"
+          ]
+        },
+        {
+          "id": 96,
+          "day": 10,
+          "indexInDay": 6,
+          "term": "BAF (Bunker Adjustment Factor)",
+          "abbreviation": "BAF",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phụ phí biến động giá nhiên liệu",
+          "example": "Shipping lines increased BAF due to oil prices.",
+          "acceptedAnswers": [
+            "baf",
+            "baf (bunker adjustment factor)",
+            "bunker adjustment factor"
+          ]
+        },
+        {
+          "id": 97,
+          "day": 10,
+          "indexInDay": 7,
+          "term": "PSS (Peak Season Surcharge)",
+          "abbreviation": "PSS",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phụ phí mùa cao điểm",
+          "example": "PSS usually applies from August to November.",
+          "acceptedAnswers": [
+            "peak season surcharge",
+            "pss",
+            "pss (peak season surcharge)"
+          ]
+        },
+        {
+          "id": 98,
+          "day": 10,
+          "indexInDay": 8,
+          "term": "LSS (Low Sulphur Surcharge)",
+          "abbreviation": "LSS",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phụ phí giảm thải lưu huỳnh",
+          "example": "LSS is charged per TEU on Asian routes.",
+          "acceptedAnswers": [
+            "low sulphur surcharge",
+            "lss",
+            "lss (low sulphur surcharge)"
+          ]
+        },
+        {
+          "id": 99,
+          "day": 10,
+          "indexInDay": 9,
+          "term": "CIC (Container Imbalance Charge)",
+          "abbreviation": "CIC",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Phụ phí mất cân đối vỏ container",
+          "example": "CIC applies when empty boxes are scarce.",
+          "acceptedAnswers": [
+            "cic",
+            "cic (container imbalance charge)",
+            "container imbalance charge"
+          ]
+        },
+        {
+          "id": 100,
+          "day": 10,
+          "indexInDay": 10,
+          "term": "Handling fee",
+          "abbreviation": null,
+          "ipa": "/ˈhænd.lɪŋ fiː/",
+          "meaning": "Phí làm hàng / Phí dịch vụ giao nhận",
+          "example": "Forwarder charges a $30 handling fee per set.",
+          "acceptedAnswers": [
+            "handling fee"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "titleVi": "THỦ TỤC HẢI QUAN CƠ BẢN",
+      "titleEn": "CUSTOMS CLEARANCE",
+      "description": "Từ vựng phục vụ khâu khai báo, phân luồng và thông quan xuất nhập khẩu.",
+      "words": [
+        {
+          "id": 101,
+          "day": 11,
+          "indexInDay": 1,
+          "term": "Customs clearance",
+          "abbreviation": null,
+          "ipa": "/ˈkʌs.təmz ˈklɪə.rəns/",
+          "meaning": "Thông quan hải quan",
+          "example": "Customs clearance usually takes 1–2 days.",
+          "acceptedAnswers": [
+            "customs clearance"
+          ]
+        },
+        {
+          "id": 102,
+          "day": 11,
+          "indexInDay": 2,
+          "term": "Customs declaration",
+          "abbreviation": null,
+          "ipa": "/ˌdek.ləˈreɪ.ʃən/",
+          "meaning": "Tờ khai hải quan",
+          "example": "Check all details on the customs declaration.",
+          "acceptedAnswers": [
+            "customs declaration"
+          ]
+        },
+        {
+          "id": 103,
+          "day": 11,
+          "indexInDay": 3,
+          "term": "HS Code",
+          "abbreviation": null,
+          "ipa": "/eɪtʃ es kəʊd/",
+          "meaning": "Mã phân loại hàng hóa XNK",
+          "example": "Import duty depends on the HS Code.",
+          "acceptedAnswers": [
+            "hs code"
+          ]
+        },
+        {
+          "id": 104,
+          "day": 11,
+          "indexInDay": 4,
+          "term": "Duty / Tariff",
+          "abbreviation": null,
+          "ipa": "/ˈdjuː.ti/",
+          "meaning": "Thuế xuất nhập khẩu",
+          "example": "Some goods enjoy 0% import duty.",
+          "acceptedAnswers": [
+            "duty",
+            "duty / tariff",
+            "tariff"
+          ]
+        },
+        {
+          "id": 105,
+          "day": 11,
+          "indexInDay": 5,
+          "term": "Inspection",
+          "abbreviation": null,
+          "ipa": "/ɪnˈspek.ʃən/",
+          "meaning": "Kiểm hóa (kiểm tra thực tế hàng)",
+          "example": "The shipment was selected for physical inspection.",
+          "acceptedAnswers": [
+            "inspection"
+          ]
+        },
+        {
+          "id": 106,
+          "day": 11,
+          "indexInDay": 6,
+          "term": "Green channel",
+          "abbreviation": null,
+          "ipa": "/ɡriːn ˈtʃæn.əl/",
+          "meaning": "Luồng xanh (miễn kiểm, thông quan)",
+          "example": "Our declaration got the green channel.",
+          "acceptedAnswers": [
+            "green channel"
+          ]
+        },
+        {
+          "id": 107,
+          "day": 11,
+          "indexInDay": 7,
+          "term": "Yellow channel",
+          "abbreviation": null,
+          "ipa": "/ˈjel.əʊ ˈtʃæn.əl/",
+          "meaning": "Luồng vàng (kiểm tra hồ sơ giấy)",
+          "example": "Yellow channel requires submitting documents.",
+          "acceptedAnswers": [
+            "yellow channel"
+          ]
+        },
+        {
+          "id": 108,
+          "day": 11,
+          "indexInDay": 8,
+          "term": "Red channel",
+          "abbreviation": null,
+          "ipa": "/red ˈtʃæn.əl/",
+          "meaning": "Luồng đỏ (kiểm cả hồ sơ & hàng)",
+          "example": "Red channel causes extra time and cost.",
+          "acceptedAnswers": [
+            "red channel"
+          ]
+        },
+        {
+          "id": 109,
+          "day": 11,
+          "indexInDay": 9,
+          "term": "Prohibited goods",
+          "abbreviation": null,
+          "ipa": "/prəˈhɪb.ɪ.tɪd ɡʊdz/",
+          "meaning": "Hàng cấm xuất/nhập khẩu",
+          "example": "Make sure the cargo contains no prohibited goods.",
+          "acceptedAnswers": [
+            "prohibited goods"
+          ]
+        },
+        {
+          "id": 110,
+          "day": 11,
+          "indexInDay": 10,
+          "term": "Release",
+          "abbreviation": null,
+          "ipa": "/rɪˈliːs/",
+          "meaning": "Giải phóng hàng / Cho phép lấy hàng",
+          "example": "Customs has released our container.",
+          "acceptedAnswers": [
+            "release"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "titleVi": "NGHIỆP VỤ HẢI QUAN CHUYÊN SÂU",
+      "titleEn": "CUSTOMS OPERATIONS",
+      "description": "Các thuật ngữ về trị giá tính thuế, hoàn thuế, tạm nhập tái xuất và kho ngoại quan.",
+      "words": [
+        {
+          "id": 111,
+          "day": 12,
+          "indexInDay": 1,
+          "term": "Customs value",
+          "abbreviation": null,
+          "ipa": "/ˈkʌs.təmz ˈvæl.juː/",
+          "meaning": "Trị giá tính thuế hải quan",
+          "example": "Freight and insurance are included in customs value.",
+          "acceptedAnswers": [
+            "customs value"
+          ]
+        },
+        {
+          "id": 112,
+          "day": 12,
+          "indexInDay": 2,
+          "term": "VAT (Value Added Tax)",
+          "abbreviation": "VAT",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Thuế giá trị gia tăng (hàng nhập khẩu)",
+          "example": "Import VAT is typically 8% or 10%.",
+          "acceptedAnswers": [
+            "value added tax",
+            "vat",
+            "vat (value added tax)"
+          ]
+        },
+        {
+          "id": 113,
+          "day": 12,
+          "indexInDay": 3,
+          "term": "Tax exemption",
+          "abbreviation": null,
+          "ipa": "/tæks ɪɡˈzemp.ʃən/",
+          "meaning": "Miễn thuế xuất nhập khẩu",
+          "example": "Processing goods qualify for tax exemption.",
+          "acceptedAnswers": [
+            "tax exemption"
+          ]
+        },
+        {
+          "id": 114,
+          "day": 12,
+          "indexInDay": 4,
+          "term": "Bonded warehouse",
+          "abbreviation": null,
+          "ipa": "/ˈbɒn.dɪd ˈweə.haʊs/",
+          "meaning": "Kho ngoại quan (chưa nộp thuế NK)",
+          "example": "Store cargo in a bonded warehouse before distribution.",
+          "acceptedAnswers": [
+            "bonded warehouse"
+          ]
+        },
+        {
+          "id": 115,
+          "day": 12,
+          "indexInDay": 5,
+          "term": "Temporary import",
+          "abbreviation": null,
+          "ipa": "/ˈtem.pər.ər.i ˈɪm.pɔːt/",
+          "meaning": "Tạm nhập (để tái xuất/triển lãm)",
+          "example": "Exhibition equipment enters under temporary import.",
+          "acceptedAnswers": [
+            "temporary import"
+          ]
+        },
+        {
+          "id": 116,
+          "day": 12,
+          "indexInDay": 6,
+          "term": "Re-export",
+          "abbreviation": null,
+          "ipa": "/ˌriː.ɪkˈspɔːt/",
+          "meaning": "Tái xuất khẩu",
+          "example": "Goods must be re-exported within 60 days.",
+          "acceptedAnswers": [
+            "re-export"
+          ]
+        },
+        {
+          "id": 117,
+          "day": 12,
+          "indexInDay": 7,
+          "term": "Quota",
+          "abbreviation": null,
+          "ipa": "/ˈkwəʊ.tə/",
+          "meaning": "Hạn ngạch xuất nhập khẩu",
+          "example": "Rice exports are subject to tariff quotas.",
+          "acceptedAnswers": [
+            "quota"
+          ]
+        },
+        {
+          "id": 118,
+          "day": 12,
+          "indexInDay": 8,
+          "term": "Sanction / Penalty",
+          "abbreviation": null,
+          "ipa": "/ˈsæŋk.ʃən/",
+          "meaning": "Chế tài / Phạt vi phạm hành chính",
+          "example": "Wrong HS code declaration may lead to a penalty.",
+          "acceptedAnswers": [
+            "penalty",
+            "sanction",
+            "sanction / penalty"
+          ]
+        },
+        {
+          "id": 119,
+          "day": 12,
+          "indexInDay": 9,
+          "term": "Post-clearance audit",
+          "abbreviation": null,
+          "ipa": "/pəʊst ˈklɪə.rəns ˈɔː.dɪt/",
+          "meaning": "Kiểm tra sau thông quan",
+          "example": "Keep all shipping records for post-clearance audit.",
+          "acceptedAnswers": [
+            "post-clearance audit"
+          ]
+        },
+        {
+          "id": 120,
+          "day": 12,
+          "indexInDay": 10,
+          "term": "Certificate of Free Sale (CFS)",
+          "abbreviation": "CFS",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Giấy chứng nhận lưu hành tự do",
+          "example": "Cosmetics require a CFS for import clearance.",
+          "acceptedAnswers": [
+            "certificate of free sale",
+            "certificate of free sale (cfs)",
+            "cfs"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "titleVi": "KHO BÃI & CHUỖI CUNG ỨNG",
+      "titleEn": "WAREHOUSING & SUPPLY CHAIN",
+      "description": "Từ vựng về quản lý tồn kho, chia chọn đơn hàng và vận hành trung tâm phân phối.",
+      "words": [
+        {
+          "id": 121,
+          "day": 13,
+          "indexInDay": 1,
+          "term": "Warehouse",
+          "abbreviation": null,
+          "ipa": "/ˈweə.haʊs/",
+          "meaning": "Kho hàng",
+          "example": "Move the pallets to the main warehouse.",
+          "acceptedAnswers": [
+            "warehouse"
+          ]
+        },
+        {
+          "id": 122,
+          "day": 13,
+          "indexInDay": 2,
+          "term": "Inventory / Stock",
+          "abbreviation": null,
+          "ipa": "/ˈɪn.vən.tər.i/",
+          "meaning": "Hàng tồn kho",
+          "example": "We conduct an inventory count every month.",
+          "acceptedAnswers": [
+            "inventory",
+            "inventory / stock",
+            "stock"
+          ]
+        },
+        {
+          "id": 123,
+          "day": 13,
+          "indexInDay": 3,
+          "term": "Lead time",
+          "abbreviation": null,
+          "ipa": "/ˈliːd taɪm/",
+          "meaning": "Thời gian từ lúc đặt hàng đến khi nhận",
+          "example": "Supplier promised a 2-week production lead time.",
+          "acceptedAnswers": [
+            "lead time"
+          ]
+        },
+        {
+          "id": 124,
+          "day": 13,
+          "indexInDay": 4,
+          "term": "Supply chain",
+          "abbreviation": null,
+          "ipa": "/səˈplaɪ tʃeɪn/",
+          "meaning": "Chuỗi cung ứng",
+          "example": "Disruptions affect the global supply chain.",
+          "acceptedAnswers": [
+            "supply chain"
+          ]
+        },
+        {
+          "id": 125,
+          "day": 13,
+          "indexInDay": 5,
+          "term": "Distribution center (DC)",
+          "abbreviation": "DC",
+          "ipa": "/ˌdɪs.trɪˈbjuː.ʃən/",
+          "meaning": "Trung tâm phân phối",
+          "example": "Goods are sorted at the regional DC.",
+          "acceptedAnswers": [
+            "dc",
+            "distribution center",
+            "distribution center (dc)"
+          ]
+        },
+        {
+          "id": 126,
+          "day": 13,
+          "indexInDay": 6,
+          "term": "Pick and pack",
+          "abbreviation": null,
+          "ipa": "/pɪk ənd pæk/",
+          "meaning": "Lấy hàng và đóng gói theo đơn",
+          "example": "Our 3PL provides pick and pack services.",
+          "acceptedAnswers": [
+            "pick and pack"
+          ]
+        },
+        {
+          "id": 127,
+          "day": 13,
+          "indexInDay": 7,
+          "term": "3PL (Third-Party Logistics)",
+          "abbreviation": "3PL",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Dịch vụ logistics bên thứ ba",
+          "example": "Outsourcing to a 3PL reduces fixed costs.",
+          "acceptedAnswers": [
+            "3pl",
+            "3pl (third-party logistics)",
+            "third-party logistics"
+          ]
+        },
+        {
+          "id": 128,
+          "day": 13,
+          "indexInDay": 8,
+          "term": "Forklift",
+          "abbreviation": null,
+          "ipa": "/ˈfɔːk.lɪft/",
+          "meaning": "Xe nâng hàng",
+          "example": "Use a forklift to load heavy pallets onto the truck.",
+          "acceptedAnswers": [
+            "forklift"
+          ]
+        },
+        {
+          "id": 129,
+          "day": 13,
+          "indexInDay": 9,
+          "term": "Barcode / SKU",
+          "abbreviation": null,
+          "ipa": "/ˈbɑː.kəʊd/",
+          "meaning": "Mã vạch / Mã lưu kho sản phẩm",
+          "example": "Scan each SKU upon warehouse receipt.",
+          "acceptedAnswers": [
+            "barcode",
+            "barcode / sku",
+            "sku"
+          ]
+        },
+        {
+          "id": 130,
+          "day": 13,
+          "indexInDay": 10,
+          "term": "Cross-docking",
+          "abbreviation": null,
+          "ipa": "/ˌkrɒsˈdɒk.ɪŋ/",
+          "meaning": "Phân phối thẳng (không lưu kho lâu)",
+          "example": "Cross-docking speeds up retail delivery.",
+          "acceptedAnswers": [
+            "cross-docking"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "titleVi": "VẬN TẢI HÀNG KHÔNG & ĐƯỜNG BỘ",
+      "titleEn": "AIR & INLAND TRUCKING",
+      "description": "Các thuật ngữ đặc thù cho hàng bay (Air) và vận tải xe tải nội địa (Trucking).",
+      "words": [
+        {
+          "id": 131,
+          "day": 14,
+          "indexInDay": 1,
+          "term": "Chargeable weight (CW)",
+          "abbreviation": "CW",
+          "ipa": "/ˈtʃɑː.dʒə.bəl weɪt/",
+          "meaning": "Trọng lượng tính cước (hàng Air)",
+          "example": "Air freight is based on chargeable weight.",
+          "acceptedAnswers": [
+            "chargeable weight",
+            "chargeable weight (cw)",
+            "cw"
+          ]
+        },
+        {
+          "id": 132,
+          "day": 14,
+          "indexInDay": 2,
+          "term": "Dimensional / Volume weight",
+          "abbreviation": null,
+          "ipa": "/daɪˈmen.ʃən.əl/",
+          "meaning": "Trọng lượng quy đổi từ thể tích",
+          "example": "Compare gross weight and volume weight to get CW.",
+          "acceptedAnswers": [
+            "dimensional",
+            "dimensional / volume weight",
+            "volume weight"
+          ]
+        },
+        {
+          "id": 133,
+          "day": 14,
+          "indexInDay": 3,
+          "term": "MAWB (Master Air Waybill)",
+          "abbreviation": "MAWB",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Vận đơn hàng không chủ (hãng bay cấp)",
+          "example": "Airline issued the MAWB for the consolidated flight.",
+          "acceptedAnswers": [
+            "master air waybill",
+            "mawb",
+            "mawb (master air waybill)"
+          ]
+        },
+        {
+          "id": 134,
+          "day": 14,
+          "indexInDay": 4,
+          "term": "HAWB (House Air Waybill)",
+          "abbreviation": "HAWB",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Vận đơn hàng không nhà (FWD cấp)",
+          "example": "Check the HAWB number for shipment status.",
+          "acceptedAnswers": [
+            "hawb",
+            "hawb (house air waybill)",
+            "house air waybill"
+          ]
+        },
+        {
+          "id": 135,
+          "day": 14,
+          "indexInDay": 5,
+          "term": "ULD (Unit Load Device)",
+          "abbreviation": "ULD",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Mâm/thùng chuyên dụng trên máy bay",
+          "example": "Cargo is built up onto an aircraft ULD.",
+          "acceptedAnswers": [
+            "uld",
+            "uld (unit load device)",
+            "unit load device"
+          ]
+        },
+        {
+          "id": 136,
+          "day": 14,
+          "indexInDay": 6,
+          "term": "Inland trucking / Haulage",
+          "abbreviation": null,
+          "ipa": "/ˈɪn.lənd ˈtrʌk.ɪŋ/",
+          "meaning": "Vận tải đường bộ nội địa",
+          "example": "Arrange inland trucking from port to factory.",
+          "acceptedAnswers": [
+            "haulage",
+            "inland trucking",
+            "inland trucking / haulage"
+          ]
+        },
+        {
+          "id": 137,
+          "day": 14,
+          "indexInDay": 7,
+          "term": "FTL (Full Truckload)",
+          "abbreviation": "FTL",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Vận chuyển nguyên xe tải",
+          "example": "We booked an FTL 10-ton truck for Hanoi.",
+          "acceptedAnswers": [
+            "ftl",
+            "ftl (full truckload)",
+            "full truckload"
+          ]
+        },
+        {
+          "id": 138,
+          "day": 14,
+          "indexInDay": 8,
+          "term": "LTL (Less Than Truckload)",
+          "abbreviation": "LTL",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Vận chuyển hàng ghép xe tải",
+          "example": "LTL is economical for small domestic orders.",
+          "acceptedAnswers": [
+            "less than truckload",
+            "ltl",
+            "ltl (less than truckload)"
+          ]
+        },
+        {
+          "id": 139,
+          "day": 14,
+          "indexInDay": 9,
+          "term": "Door-to-Door",
+          "abbreviation": null,
+          "ipa": "/ˌdɔː.təˈdɔːr/",
+          "meaning": "Giao nhận tận nơi (từ kho gửi đến kho nhận)",
+          "example": "Clients prefer Door-to-Door express service.",
+          "acceptedAnswers": [
+            "door-to-door"
+          ]
+        },
+        {
+          "id": 140,
+          "day": 14,
+          "indexInDay": 10,
+          "term": "Port-to-Port",
+          "abbreviation": null,
+          "ipa": "/ˌpɔːt.təˈpɔːt/",
+          "meaning": "Giao nhận từ cảng đi đến cảng đến",
+          "example": "Standard ocean quotes are Port-to-Port.",
+          "acceptedAnswers": [
+            "port-to-port"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "week": 2,
+      "titleVi": "RỦI RO, BẢO HIỂM & XỬ LÝ SỰ CỐ",
+      "titleEn": "CLAIMS & TROUBLESHOOTING",
+      "description": "Từ vựng dùng khi hàng bị hư hỏng, thiếu hụt, kẹt cảng hoặc khiếu nại bồi thường.",
+      "words": [
+        {
+          "id": 141,
+          "day": 15,
+          "indexInDay": 1,
+          "term": "Damage",
+          "abbreviation": null,
+          "ipa": "/ˈdæm.ɪdʒ/",
+          "meaning": "Hư hỏng hàng hóa",
+          "example": "Take photos immediately if you notice any damage.",
+          "acceptedAnswers": [
+            "damage"
+          ]
+        },
+        {
+          "id": 142,
+          "day": 15,
+          "indexInDay": 2,
+          "term": "Shortage",
+          "abbreviation": null,
+          "ipa": "/ˈʃɔː.tɪdʒ/",
+          "meaning": "Thiếu hụt số lượng hàng",
+          "example": "Report any carton shortage on the delivery receipt.",
+          "acceptedAnswers": [
+            "shortage"
+          ]
+        },
+        {
+          "id": 143,
+          "day": 15,
+          "indexInDay": 3,
+          "term": "Loss / Pilferage",
+          "abbreviation": null,
+          "ipa": "/lɒs/ /ˈpɪl.fər.ɪdʒ/",
+          "meaning": "Mất mát / Mất cắp hàng hóa",
+          "example": "Insurance covers total loss during transit.",
+          "acceptedAnswers": [
+            "loss",
+            "loss / pilferage",
+            "pilferage"
+          ]
+        },
+        {
+          "id": 144,
+          "day": 15,
+          "indexInDay": 4,
+          "term": "Claim",
+          "abbreviation": null,
+          "ipa": "/kleɪm/",
+          "meaning": "Khiếu nại đòi bồi thường",
+          "example": "File a formal claim within 7 days of delivery.",
+          "acceptedAnswers": [
+            "claim"
+          ]
+        },
+        {
+          "id": 145,
+          "day": 15,
+          "indexInDay": 5,
+          "term": "Surveyor",
+          "abbreviation": null,
+          "ipa": "/səˈveɪ.ər/",
+          "meaning": "Giám định viên (kiểm tra tổn thất)",
+          "example": "An independent surveyor inspected the wet cargo.",
+          "acceptedAnswers": [
+            "surveyor"
+          ]
+        },
+        {
+          "id": 146,
+          "day": 15,
+          "indexInDay": 6,
+          "term": "Congestion",
+          "abbreviation": null,
+          "ipa": "/kənˈdʒes.tʃən/",
+          "meaning": "Tắc nghẽn cảng / Kẹt xe",
+          "example": "Port congestion delayed vessel berthing by 4 days.",
+          "acceptedAnswers": [
+            "congestion"
+          ]
+        },
+        {
+          "id": 147,
+          "day": 15,
+          "indexInDay": 7,
+          "term": "Force Majeure",
+          "abbreviation": null,
+          "ipa": "/ˌfɔːs mæˈʒɜːr/",
+          "meaning": "Bất khả kháng (bão, chiến tranh, dịch bệnh)",
+          "example": "Typhoons are considered Force Majeure events.",
+          "acceptedAnswers": [
+            "force majeure"
+          ]
+        },
+        {
+          "id": 148,
+          "day": 15,
+          "indexInDay": 8,
+          "term": "Discrepancy",
+          "abbreviation": null,
+          "ipa": "/dɪˈskrep.ən.si/",
+          "meaning": "Sự sai lệch thông tin (trên chứng từ)",
+          "example": "Fix the weight discrepancy between CI and B/L.",
+          "acceptedAnswers": [
+            "discrepancy"
+          ]
+        },
+        {
+          "id": 149,
+          "day": 15,
+          "indexInDay": 9,
+          "term": "Amendment",
+          "abbreviation": null,
+          "ipa": "/əˈmend.mənt/",
+          "meaning": "Sự chỉnh sửa (vận đơn/tờ khai)",
+          "example": "B/L amendment after sailing costs $50.",
+          "acceptedAnswers": [
+            "amendment"
+          ]
+        },
+        {
+          "id": 150,
+          "day": 15,
+          "indexInDay": 10,
+          "term": "Proof of Delivery (POD)",
+          "abbreviation": "POD",
+          "ipa": "Viết tắt chuẩn",
+          "meaning": "Biên bản xác nhận đã giao hàng",
+          "example": "Send us the signed POD once the truck unloads.",
+          "acceptedAnswers": [
+            "pod",
+            "proof of delivery",
+            "proof of delivery (pod)"
+          ]
+        }
+      ]
+    }
+  ]
+}
